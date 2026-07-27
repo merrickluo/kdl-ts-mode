@@ -99,7 +99,7 @@
 
    :language 'kdl
    :feature 'bracket
-   '((["(" ")" "[" "]" "{" "}"]) @font-lock-bracket-face)
+   '((["(" ")" "{" "}"]) @font-lock-bracket-face)
 
    :language 'kdl
    :feature 'operator
